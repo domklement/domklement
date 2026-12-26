@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Dominik
-- 🔭 Research Intern at Mitsubishi Electric Research Laboratories (MERL), Cambridge, USA
 - 🔭 Speech & ML researcher at Speech BUT at Brno University of Technology, Czechia,
 - 📚 Ph.D. student in Computer Science with focus on Speech processing and Machine Learning at Brno University of Technology (BUT), Czechia
+- 🔭 Was a Research Intern at Mitsubishi Electric Research Laboratories (MERL), Cambridge, USA in 03/2026-12/2026
 - 🔭 Visited CLSP, Johns Hopkins University, USA in 2024-2025
 - 🎓 Check my published work on [Google Scholar](https://scholar.google.com/citations?user=AQ9-7xUAAAAJ&hl=en)
 - :link: Let's connect on [LinkedIN](https://www.linkedin.com/in/dominik-klement/)
